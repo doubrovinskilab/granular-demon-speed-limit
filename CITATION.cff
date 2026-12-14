@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article below."
+title: "A speed limit for the granular Maxwell demon: code and data"
+authors:
+  - family-names: Doubrovinski
+    given-names: Konstantin
+license: MIT
+version: "1.0"
+date-released: "2026-12-13"
+preferred-citation:
+  type: article
+  title: "A speed limit for the granular Maxwell demon, found by certifying reduced models"
+  authors:
+    - family-names: Doubrovinski
+      given-names: Konstantin
+  year: 2026
+  status: submitted

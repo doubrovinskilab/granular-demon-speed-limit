@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.log
+*.done
+marconi_puglisi/mp
+figures/*.png
+!figures/marconi_puglisi_rerun.png
+.DS_Store
